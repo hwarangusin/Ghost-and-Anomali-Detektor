@@ -1,0 +1,6 @@
+{
+  "name": "Thermal Radar",
+  "description": "Thermal Lifeform Radar and Spatial Monitoring HUD",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
